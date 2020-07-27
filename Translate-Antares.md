@@ -1,6 +1,6 @@
 ## The Developer's Way
 
-1) Fork this repo on your machine. 
+1) Fork this repo and clone the forked copy on your machine. 
 2) Open `antares` folder with you editor of choice
 3) Go to `antares/src/renderer/i18n/`
 4) Create a copy of `en-US.js` and rename with your locale shortcode (eg. it-IT).
