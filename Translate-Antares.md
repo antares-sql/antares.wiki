@@ -1,8 +1,8 @@
 ## The Developer's Way
 
-1) Fork this repo and clone the forked copy on your machine. 
-2) Open `antares` folder with you editor of choice
-3) Go to `antares/src/renderer/i18n/`
+1) [Fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) this repo and clone the forked copy on your machine. 
+2) Open `antares` folder with you editor of choice.
+3) Go to `antares/src/renderer/i18n/`.
 4) Create a copy of `en-US.js` and rename with your locale shortcode (eg. it-IT).
 5) Translate all strings contained in this new file. Make sure to not delete `{variables}` or `|`.
 6) In the same folder, edit `index.js` and add a key: value pair as `'short-code': require('./loocale-file')`, like follow:
