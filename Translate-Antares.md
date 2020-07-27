@@ -19,7 +19,9 @@ export default {
    'it-IT': 'Italiano'
 };
 ```
-8) Save, commit and make a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) on this repo!
+8) Save and run `npm i` & `npm run dev` in `antares` folder.
+9) In Antares app just opened go to setting, select your brand new translation and test that everything works.
+10) Commit and make a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) on this repo!
 
 ## The Fast Way
 
