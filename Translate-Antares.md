@@ -12,7 +12,7 @@ messages: {
    'it-IT': require('./it-IT')
 }
 ```
-7) In the same folder, edit `supported-locales.js` to add a key: value pair with `'short-code': 'Language Name'` ('Language Name' in original language) as follow:
+7) In the same folder, edit `supported-locales.js` to add a key: value pair with `'short-code': 'Language Name in original language'` as follow:
 ```js
 export default {
    'en-US': 'English',// <- do not forget comma on the line above your new locale
