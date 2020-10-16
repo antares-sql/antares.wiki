@@ -1,4 +1,4 @@
-![Antares Logo](https://raw.githubusercontent.com/Fabio286/antares/master/docs/logo.png)
+![Antares Logo](https://raw.githubusercontent.com/Fabio286/antares/master/docs/screen-alpha.png)
 
 ## What is Antares?
 
