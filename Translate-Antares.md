@@ -1,4 +1,4 @@
-## The Developer's Way
+## The developer's way
 
 1) [Fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) this repo and clone the forked copy on your machine. 
 2) Open `antares` folder with your editor of choice.
@@ -23,7 +23,7 @@ export default {
 9) In Antares app just opened go to setting, select your brand new translation and test that everything works.
 10) Commit and make a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) on this repo!
 
-## The Fast Way
+## The fast way
 
 1) Download [this file](https://raw.githubusercontent.com/EStarium/antares/master/src/renderer/i18n/en-US.js).
 5) Translate all strings contained in this file. Make sure to not delete `{variables}` or `|`.
