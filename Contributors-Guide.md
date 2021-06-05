@@ -12,6 +12,10 @@ For every other question related to this project please [contact me](https://git
 
 ## Conventions
 
+### Electron
+
+- **kebab-case** for IPC event names.
+
 ### Vue
 
 - **PascalCase** for file names (with .vue extension) and including components inside others (`<MyComponent/>`).  
