@@ -12,3 +12,4 @@ If you are curious to try this early state of Antares you can download and insta
 ## How can I support the project?
 
 - [Translate Antares](https://github.com/EStarium/antares/wiki/Translate-Antares)
+- [Contributors Guide](https://github.com/Fabio286/antares/wiki/Contributors-Guide)
