@@ -6,7 +6,44 @@ For every other question related to this project please [contact me](https://git
 
 ## Project Structure
 
+The main files of the application are located inside `src` folder and are groupped in three subfolders.
+
+### `common`
+
+This folder contains small libraries, classes and objects. The purpose of `common` folder is to group together utilities used by **renderer** and **main** processes.  
+Noteworthy is the `customizations` folder that contains clients related customizations. Those settings are merged with `default.js` that lists every option.  
+Client related customizations are stored on Vuex and can be accessed by `customizations` property of current workspace object, or importing `common/customizations`.  
+
+An use case of customizations object can be the following:
+
+```js
+computed: {
+      defaultEngine () {
+         if (this.workspace.customizations.engines)
+            return this.workspace.engines.find(engine => engine.isDefault).name;
+         return '';
+      }
+}
+```
+
+In this case the computed property `defaultEngine` returns the default engine for MySQL client, or an empty string with PostgreSQL that doesn't have engines.  
+Customization properties are also useful **if some features are ready for one client but not others**.
+
+### `main`
+
+Inside this folder are located all files required by main process.  
+`ipc-handlers` subfolder includes all IPC handlers for events sent from renderer process.  
+`libs` subfolder includes classes related to clients and **query and connection logics**.  
+**Everything above client's class level should be "client agnostic"** with a neutral and uniformed api interface
+
+### `renderer`
+
+In this folder is located the structure of Vue frontend application.
+
 ## Build
+
+The command to build Antares SQL locally is `npm run build:local`.  
+`build` command (without `:local`) is used exclusively by the GitHub Action.
 
 ## Conventions
 
@@ -35,15 +72,14 @@ The project includes [ESlint](https://eslint.org/) and [StyleLint](https://style
 Alternatively you can launch following commands to lint the project.  
 
 Check if all the style rules have been followed:
-```
+```console
 npm run lint
 ```
 
 Apply style rules globally if possible:  
-```
+```console
 npm run lint:fix
 ```
-
 
 ### Commits
 
@@ -52,6 +88,12 @@ Basicly it's important to have **single scoped commits with a prefix** that foll
 For Visual Studio Code users may be useful [Conventional Commits](https://marketplace.visualstudio.com/items?itemName=vivaxy.vscode-conventional-commits) extension.
 
 ## Debug
+
+**Dev mode**:
+
+```console
+npm run dev
+```
 
 **Visual Studio Code:**
 
