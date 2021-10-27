@@ -81,6 +81,10 @@ Apply style rules globally if possible:
 npm run lint:fix
 ```
 
+### Other recommendations
+
+Please, use if possible **template literals** to compose strings and **avoid unnecessary dependencies**.
+
 ### Commits
 
 The commit style adopted for this project is [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).  
