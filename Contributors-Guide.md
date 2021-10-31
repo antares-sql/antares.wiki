@@ -93,30 +93,11 @@ For Visual Studio Code users may be useful [Conventional Commits](https://market
 
 ## Debug
 
-**Dev mode**:
+**Debug mode**:
 
 ```console
-npm run dev
+npm run debug
 ```
 
-**Visual Studio Code:**
-
-``` json
-{
-   "version": "0.2.0",
-   "configurations": [
-      {
-         "type": "node",
-         "request": "launch",
-         "name": "Launch Electron in debugger",
-         "autoAttachChildProcesses": true,
-         "runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron-webpack",
-         "runtimeArgs": [
-             "dev"
-         ],
-         "env": {},
-         "console": "integratedTerminal",
-      }
-   ]
-}
-```
+After running the debug mode Antares will listen on port 9222 (main process) for a debugger.  
+On **Visual Studio Code** just launch "*Electron: Main*" configurations after running Antares in debug mode.
