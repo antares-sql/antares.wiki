@@ -3,7 +3,7 @@
 1) [Fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) this repo and clone the forked copy on your machine. 
 2) Open `antares` folder with your editor of choice.
 3) Go to `antares/src/renderer/i18n/`.
-4) Create a copy of `en-US.js` and rename with your locale shortcode (eg. it-IT).
+4) Create a copy of `en-US.js` and rename with your locale shortcode composed by [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), minus (`-`) and [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) (eg. it-IT).
 5) Translate all strings contained in this new file. Make sure to not delete `{variables}` or `|`.
 6) In the same folder, edit `index.js` and add a key: value pair as `'short-code': require('./loocale-file')`, like follow:
 ```js
@@ -27,7 +27,7 @@ export default {
 
 1) Download [this file](https://raw.githubusercontent.com/EStarium/antares/master/src/renderer/i18n/en-US.js).
 5) Translate all strings contained in this file. Make sure to not delete `{variables}` or `|`.
-3) Rename it with your locale shortcode (eg. fr-FR).
+3) Rename it with your locale shortcode composed by [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), minus (`-`) and [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) (eg. fr-FR).
 4) Open a [new issue](https://github.com/EStarium/antares/issues) with title "New Translation: {Locale name in original language}".
 5) Drag the file in the issue, write your name and the link to your Github profile (if you want), i'll add in README.md.
 6) Submit.
