@@ -3,13 +3,17 @@
 1) [Fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) this repo and clone the forked copy on your machine. 
 2) Open `antares` folder with your editor of choice.
 3) Go to `antares/src/renderer/i18n/`.
-4) Create a copy of `en-US.js` and rename with your locale shortcode composed by [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), minus (`-`) and [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) (eg. it-IT).
-5) Translate all strings contained in this new file. Make sure to not delete `{variables}` or `|`.
-6) In the same folder, edit `index.js` and add a key: value pair as `'short-code': require('./loocale-file')`, like follow:
-```js
+4) Create a copy of `en-US.ts` and rename with your locale shortcode composed by [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), minus (`-`) and [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) (eg. it-IT).
+5) On first line rename `export const enUS` in `export const (locale shortcode without '-')`.
+6) Translate all strings contained in this new file. Make sure to not delete `{variables}` or `|`.
+7) In the same folder, edit `index.ts`, import the new translation and add a key: value pair like follow:
+```ts
+import { enUS } from './en-US';
+import { itIT } from './it-IT';
+
 messages: {
-   'en-US': require('./en-US'),// <- do not forget comma on the line above your new locale
-   'it-IT': require('./it-IT')
+   'en-US': enUS,// <- do not forget comma on the line above your new locale
+   'it-IT': itIT
 }
 ```
 7) In the same folder, edit `supported-locales.js` to add a key: value pair with `'short-code': 'Language Name in original language'` as follow:
@@ -25,7 +29,7 @@ export default {
 
 ## The fast way
 
-1) Download [this file](https://raw.githubusercontent.com/EStarium/antares/master/src/renderer/i18n/en-US.js).
+1) Download [this file](https://raw.githubusercontent.com/antares-sql/antares/master/src/renderer/i18n/en-US.ts).
 5) Translate all strings contained in this file. Make sure to not delete `{variables}` or `|`.
 3) Rename it with your locale shortcode composed by [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), minus (`-`) and [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) (eg. fr-FR).
 4) Open a [new issue](https://github.com/EStarium/antares/issues) with title "New Translation: {Locale name in original language}".
