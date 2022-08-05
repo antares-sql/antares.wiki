@@ -35,3 +35,7 @@ export default {
 4) Open a [new issue](https://github.com/EStarium/antares/issues) with title "New Translation: {Locale name in original language}".
 5) Drag the file in the issue, write your name and the link to your Github profile (if you want), i'll add in README.md.
 6) Submit.
+
+## Problems with translation?
+
+Do not hesitate to contact me at fabio286@gmail.com for any questions or if you have problems with the translation procedure.
