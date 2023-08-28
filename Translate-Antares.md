@@ -23,9 +23,10 @@ export default {
    'it-IT': 'Italiano'
 };
 ```
-8) Save and run `npm i` & `npm run debug` in `antares` folder.
-9) In Antares app just opened go to setting, select your brand new translation and test that everything works.
-10) Commit and make a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) on this repo!
+8) Install [Node.js](https://nodejs.org).
+9) Save and run `npm i` & `npm run debug` in `antares` folder.
+10) In Antares app just opened go to setting, select your brand new translation and test that everything works.
+11) Commit and make a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) on this repo!
 
 ## The fast way
 
@@ -38,11 +39,14 @@ export default {
 
 ## Update an existing translation
 
-To update an existing translation, one must first add missing words and messages and then proceed with the translation.
-
-1) Open the translation file you want to update and check what is the latest translation of the `word`, `message` and `faker` groups.
-2) Open the file `en-US.ts`, scroll until you find the properties of `word`, `message` and `faker` present after the last one translated and copy and paste them into the relevant groups in the file you are translating.
-3) Translate strings and send the updated translation in one of the above ways.
+1) [Fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) this repo and clone the forked copy on your machine. 
+2) Install [Node.js](https://nodejs.org).
+3) Open a terminal in `antares` folder and run `npm run translation:check short-code` replacing short-code with the one you are updating.
+4) The command will output which terms are missing or not translated from english.
+5) Open `antares` folder with your editor of choice.
+6) Go to `antares/src/renderer/i18n/` and open the locale file you want to translate.
+7) Add and translate missing terms and consider whether to translate untranslated terms.
+8) Send the updated translation in one of the above ways.
 
 ## Problems with translation?
 
