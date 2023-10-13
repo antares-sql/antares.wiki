@@ -50,4 +50,4 @@ export default {
 
 ## Problems with translation?
 
-Do not hesitate to contact me at fabio286@gmail.com for any questions or if you have problems with the translation procedure.
+Do not hesitate to contact me at info@fabiodistasio.it for any questions or if you have problems with the translation procedure.
